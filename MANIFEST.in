@@ -1,0 +1,7 @@
+include README.md llms.txt
+recursive-include docs *.md
+include mount/Cargo.toml mount/Cargo.lock
+recursive-include mount/src *.rs *.json
+recursive-include mount/tests *.rs
+prune mount/target
+prune src/shuhpc/bin

@@ -1,0 +1,68 @@
+[build-system]
+requires = ["setuptools>=70.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shuhpc-cli"
+version = "0.2.0"
+description = "shuhpc - CLI for the Shanghai University HPC5000 supercomputing platform"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "shuhpc-cli Developers" }]
+keywords = ["hpc", "gpu", "shanghai-university", "cli", "supercomputer", "shuhpc"]
+dependencies = [
+    "click>=8.0",
+    "typer>=0.12",
+    "jmespath>=1.0",
+    "mcp>=2.0",
+    "pyyaml>=6.0",
+    "rich>=13.7",
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+dist = [
+    "pyinstaller>=6.0",
+]
+
+[project.scripts]
+shuhpc = "shuhpc.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+shuhpc = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint.flake8-bugbear]
+# Typer parameter declarations call functions in defaults; this is the recommended pattern
+extend-immutable-calls = ["typer.Argument", "typer.Option"]
+
+[tool.mypy]
+python_version = "3.10"
+files = ["src/shuhpc"]
+# Typer parameter declarations make decorator signatures differ from runtime; stub-level strictness is not required here
+ignore_missing_imports = true
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+no_implicit_optional = true
+strict_equality = true
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+[tool.ruff.lint.per-file-ignores]
+# Returning Self from __enter__ is 3.11+ syntax; this package supports 3.10
+"src/shuhpc/tui.py" = ["PYI034"]

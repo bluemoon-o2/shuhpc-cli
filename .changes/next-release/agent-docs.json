@@ -1,0 +1,32 @@
+[
+  {
+    "type": "enhancement",
+    "category": "docs",
+    "description": "Publish a full docs/ reference: commands, output and exit contract, authentication, automation and CI, MCP tool catalog, billing units, platform notes, troubleshooting and agent skill usage, plus llms.txt as a compact agent index."
+  },
+  {
+    "type": "enhancement",
+    "category": "agent",
+    "description": "Rewrite the three shuhpc-ops SKILL.md copies with trigger-based descriptions, safety rules and shared command/workflow references; keep all three byte-identical."
+  },
+  {
+    "type": "enhancement",
+    "category": "cli",
+    "description": "Document `shuhpc token show` (`--shell`/`--json`/`--profile`) as the way to export a credential into SHUHPC_TOKEN for headless CI, with an explicit rule to call it only when the user asks to export credentials."
+  },
+  {
+    "type": "bugfix",
+    "category": "docs",
+    "description": "Correct documentation to match the CLI: JSON is always the default, credentials may come from the environment, every failure emits a structured envelope, exit code 6 is reserved, and MCP tool behavior is described without parity overclaims."
+  },
+  {
+    "type": "enhancement",
+    "category": "mcp",
+    "description": "Document shared MCP parameters, tool annotations, structuredContent, the intentionally omitted tools, and shuhpc mcp list --json as the single source of truth for the tool catalog."
+  },
+  {
+    "type": "enhancement",
+    "category": "distribution",
+    "description": "Include README.md, llms.txt and docs/*.md in source distributions via MANIFEST.in."
+  }
+]

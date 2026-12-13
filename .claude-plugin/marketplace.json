@@ -1,0 +1,16 @@
+{
+  "name": "shuhpc",
+  "description": "Claude Code plugins for the shuhpc CLI",
+  "owner": {
+    "name": "shuhpc-cli contributors",
+    "url": "https://github.com/bluemoon-o2/shuhpc-cli"
+  },
+  "plugins": [
+    {
+      "name": "shuhpc-ops",
+      "source": "./plugins/shuhpc-ops",
+      "description": "Operate the Shanghai University HPC5000 platform with the shuhpc CLI",
+      "version": "0.2.0"
+    }
+  ]
+}

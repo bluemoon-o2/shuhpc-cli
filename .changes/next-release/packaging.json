@@ -1,0 +1,12 @@
+[
+  {
+    "type": "bugfix",
+    "category": "distribution",
+    "description": "Check standalone upgrades before replacement and label wheels containing native helpers with their Linux platform tag."
+  },
+  {
+    "type": "bugfix",
+    "category": "distribution",
+    "description": "Include the Rust crate in source distributions and preserve first-use builds from source-only wheels."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "shuhpc-ops",
+  "description": "Operate the Shanghai University HPC5000 platform from the command line with the shuhpc CLI",
+  "version": "0.2.0",
+  "author": {
+    "name": "shuhpc-cli contributors",
+    "url": "https://github.com/bluemoon-o2/shuhpc-cli"
+  }
+}

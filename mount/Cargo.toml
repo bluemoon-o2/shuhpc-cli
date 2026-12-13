@@ -1,0 +1,53 @@
+[package]
+name = "shuhpc-fuse"
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.85"
+description = "FUSE mount and container terminal for shuhpc data volumes(Shanghai University Ziqiang 5000 / HPC5000 platform; pure Rust direct /dev/fuse access, no libfuse.so required)"
+license = "MIT"
+readme = "README.md"
+publish = false
+
+[lib]
+name = "shuhpc_fuse"
+path = "src/lib.rs"
+
+[[bin]]
+name = "shuhpc-fuse"
+path = "src/main.rs"
+
+[[bin]]
+name = "shuhpc-tui"
+path = "src/tui_main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive", "env", "wrap_help"] }
+fuser = { version = "0.18", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["blocking", "json", "multipart", "rustls-tls"], default-features = false }
+tungstenite = { version = "0.24", features = ["handshake", "rustls-tls-native-roots"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+base64 = "0.22"
+log = "0.4"
+env_logger = "0.11"
+libc = "0.2"
+crossterm = "0.29"
+unicode-width = "0.2"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "warn"
+missing_debug_implementations = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+# These are deliberate trade-offs, not oversights: kernel callbacks make heavy use of Result<_, Errno>,
+# adding context everywhere would drown out the real problems.
+module_name_repetitions = "allow"
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1

@@ -1,0 +1,18 @@
+# shuhpc CLI
+
+> Command-line client for the Shanghai University HPC5000 / Ziqiang 5000 (自强5000) supercomputing platform. One command tree for GPU containers, CPU jobs, quotas, volumes and files, with JSON-first output, documented exit codes, a stdio MCP server and a published agent skill. Use `shuhpc mcp list --json` as the live MCP tool catalog.
+
+## Core reference
+
+- [Command reference](docs/commands.md): every command, global option and flag.
+- [Output and exit contract](docs/output-contract.md): stdout/stderr, formats, `--query`, error envelope, exit codes.
+- [Authentication](docs/authentication.md): Firefox browser login, token lifetime, `SHUHPC_TOKEN`, `shuhpc token show`, CI example.
+- [Automation and CI](docs/automation.md): dry-run → commit, `--yes`, `--wait`, retries, idempotency, audit trail.
+
+## Platform and agents
+
+- [MCP tool catalog](docs/mcp.md): tools, shared parameters, safety hints, intentionally omitted tools.
+- [Agent skill](docs/skills.md): install/update `shuhpc-ops`, when to use it, safety rules.
+- [Billing and units](docs/billing.md): weighted GPU hours, core-hours, pricing, reporting rules.
+- [Platform notes](docs/platform-notes.md): API layout, container/file quirks, status conventions.
+- [Troubleshooting](docs/troubleshooting.md): symptom → fix, `shuhpc doctor`, job status codes.

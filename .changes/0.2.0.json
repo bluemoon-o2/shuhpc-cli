@@ -1,0 +1,47 @@
+[
+  {
+    "category": "cli",
+    "description": "Initial release of the shuhpc command-line client for the Shanghai University HPC5000 platform.",
+    "type": "enhancement"
+  },
+  {
+    "category": "gpu",
+    "description": "Discover GPU availability and templates, create containers, run commands inside them, and manage SSH port forwards.",
+    "type": "enhancement"
+  },
+  {
+    "category": "jobs",
+    "description": "List, cancel, suspend and resume CPU jobs.",
+    "type": "enhancement"
+  },
+  {
+    "category": "data",
+    "description": "List and mount data volumes, upload and download files, and inspect usage accounting in real GPU hours.",
+    "type": "enhancement"
+  },
+  {
+    "category": "output",
+    "description": "JSON-first stdout, JMESPath queries, table/text/YAML formats, structured error envelopes and documented exit codes.",
+    "type": "enhancement"
+  },
+  {
+    "category": "configuration",
+    "description": "Named profiles with layered precedence and a local per-profile token store.",
+    "type": "enhancement"
+  },
+  {
+    "category": "mcp",
+    "description": "stdio MCP server exposing the command tree as tools through the official MCP SDK.",
+    "type": "enhancement"
+  },
+  {
+    "category": "agent",
+    "description": "Vendor-neutral agent skill for HPC5000 operations, installable with `npx skills add bluemoon-o2/shuhpc-cli`.",
+    "type": "enhancement"
+  },
+  {
+    "category": "distribution",
+    "description": "Single-file binary, Python wheel and source distribution, plus a one-line installer script.",
+    "type": "enhancement"
+  }
+]

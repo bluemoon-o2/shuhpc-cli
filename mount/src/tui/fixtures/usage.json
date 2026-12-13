@@ -1,0 +1,498 @@
+{
+ "snapshot_at": "2026-10-07T21:55:03+08:00",
+ "model": null,
+ "quota": {
+  "total_core_hours": 200000.0,
+  "used_core_hours": 74605.0,
+  "remaining_core_hours": 125395.0,
+  "used_percent": 37.3,
+  "yuan_total": 9600.0,
+  "yuan_left": 6019.0,
+  "yuan_per_core_hour": 0.048,
+  "core_hours_per_weighted_card_hour": 80.0
+ },
+ "burn_rate_real_hours_per_day": 34.0,
+ "burn_rate_core_hours_per_day": 1204.94,
+ "runway_days": 104.1,
+ "daily": [
+  {
+   "date": "2026-09-08",
+   "core_hours": 0.0
+  },
+  {
+   "date": "2026-09-09",
+   "core_hours": 0.0
+  },
+  {
+   "date": "2026-09-10",
+   "core_hours": 0.0
+  },
+  {
+   "date": "2026-09-11",
+   "core_hours": 0.0
+  },
+  {
+   "date": "2026-09-12",
+   "core_hours": 0.0
+  },
+  {
+   "date": "2026-09-13",
+   "core_hours": 407.34
+  },
+  {
+   "date": "2026-09-14",
+   "core_hours": 407.34
+  },
+  {
+   "date": "2026-09-15",
+   "core_hours": 672.44
+  },
+  {
+   "date": "2026-09-16",
+   "core_hours": 672.44
+  },
+  {
+   "date": "2026-09-17",
+   "core_hours": 672.44
+  },
+  {
+   "date": "2026-09-18",
+   "core_hours": 0.9
+  },
+  {
+   "date": "2026-09-19",
+   "core_hours": 0.0
+  },
+  {
+   "date": "2026-09-20",
+   "core_hours": 0.0
+  },
+  {
+   "date": "2026-09-21",
+   "core_hours": 46.48
+  },
+  {
+   "date": "2026-09-22",
+   "core_hours": 1557.7
+  },
+  {
+   "date": "2026-09-23",
+   "core_hours": 1555.88
+  },
+  {
+   "date": "2026-09-24",
+   "core_hours": 1555.88
+  },
+  {
+   "date": "2026-09-25",
+   "core_hours": 1555.88
+  },
+  {
+   "date": "2026-09-26",
+   "core_hours": 1555.88
+  },
+  {
+   "date": "2026-09-27",
+   "core_hours": 782.82
+  },
+  {
+   "date": "2026-09-28",
+   "core_hours": 782.82
+  },
+  {
+   "date": "2026-09-29",
+   "core_hours": 785.72
+  },
+  {
+   "date": "2026-09-30",
+   "core_hours": 782.82
+  },
+  {
+   "date": "2026-10-01",
+   "core_hours": 782.82
+  },
+  {
+   "date": "2026-10-02",
+   "core_hours": 782.82
+  },
+  {
+   "date": "2026-10-03",
+   "core_hours": 798.46
+  },
+  {
+   "date": "2026-10-04",
+   "core_hours": 1685.09
+  },
+  {
+   "date": "2026-10-05",
+   "core_hours": 1461.79
+  },
+  {
+   "date": "2026-10-06",
+   "core_hours": 1461.79
+  },
+  {
+   "date": "2026-10-07",
+   "core_hours": 1461.79
+  }
+ ],
+ "daily_real": [
+  {
+   "date": "2026-09-08",
+   "real_hours": 0.0
+  },
+  {
+   "date": "2026-09-09",
+   "real_hours": 0.0
+  },
+  {
+   "date": "2026-09-10",
+   "real_hours": 0.0
+  },
+  {
+   "date": "2026-09-11",
+   "real_hours": 0.0
+  },
+  {
+   "date": "2026-09-12",
+   "real_hours": 0.0
+  },
+  {
+   "date": "2026-09-13",
+   "real_hours": 11.64
+  },
+  {
+   "date": "2026-09-14",
+   "real_hours": 11.64
+  },
+  {
+   "date": "2026-09-15",
+   "real_hours": 19.21
+  },
+  {
+   "date": "2026-09-16",
+   "real_hours": 19.21
+  },
+  {
+   "date": "2026-09-17",
+   "real_hours": 19.21
+  },
+  {
+   "date": "2026-09-18",
+   "real_hours": 0.03
+  },
+  {
+   "date": "2026-09-19",
+   "real_hours": 0.0
+  },
+  {
+   "date": "2026-09-20",
+   "real_hours": 0.0
+  },
+  {
+   "date": "2026-09-21",
+   "real_hours": 1.33
+  },
+  {
+   "date": "2026-09-22",
+   "real_hours": 44.51
+  },
+  {
+   "date": "2026-09-23",
+   "real_hours": 44.45
+  },
+  {
+   "date": "2026-09-24",
+   "real_hours": 44.45
+  },
+  {
+   "date": "2026-09-25",
+   "real_hours": 44.45
+  },
+  {
+   "date": "2026-09-26",
+   "real_hours": 44.45
+  },
+  {
+   "date": "2026-09-27",
+   "real_hours": 22.37
+  },
+  {
+   "date": "2026-09-28",
+   "real_hours": 22.37
+  },
+  {
+   "date": "2026-09-29",
+   "real_hours": 22.45
+  },
+  {
+   "date": "2026-09-30",
+   "real_hours": 22.37
+  },
+  {
+   "date": "2026-10-01",
+   "real_hours": 22.37
+  },
+  {
+   "date": "2026-10-02",
+   "real_hours": 22.37
+  },
+  {
+   "date": "2026-10-03",
+   "real_hours": 22.81
+  },
+  {
+   "date": "2026-10-04",
+   "real_hours": 45.18
+  },
+  {
+   "date": "2026-10-05",
+   "real_hours": 41.77
+  },
+  {
+   "date": "2026-10-06",
+   "real_hours": 41.77
+  },
+  {
+   "date": "2026-10-07",
+   "real_hours": 41.77
+  }
+ ],
+ "daily_by_model": {
+  "4090": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   407.34,
+   407.34,
+   672.44,
+   672.44,
+   672.44,
+   0.9,
+   0.0,
+   0.0,
+   46.48,
+   1557.7,
+   1555.88,
+   1555.88,
+   1555.88,
+   1555.88,
+   782.82,
+   782.82,
+   785.72,
+   782.82,
+   782.82,
+   782.82,
+   798.46,
+   1684.24,
+   1461.79,
+   1461.79,
+   1461.79
+  ],
+  "A100": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.84,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "daily_real_by_model": {
+  "4090": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   11.64,
+   11.64,
+   19.21,
+   19.21,
+   19.21,
+   0.03,
+   0.0,
+   0.0,
+   1.33,
+   44.51,
+   44.45,
+   44.45,
+   44.45,
+   44.45,
+   22.37,
+   22.37,
+   22.45,
+   22.37,
+   22.37,
+   22.37,
+   22.81,
+   45.17,
+   41.77,
+   41.77,
+   41.77
+  ],
+  "A100": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.01,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "by_model": [
+  {
+   "gpu_model": "4090",
+   "pricing": 0.4375,
+   "core_hours_per_real_hour": 35.0,
+   "yuan_per_real_hour": 1.68,
+   "real_hours_left": 3582.7,
+   "days_left": 149.3
+  },
+  {
+   "gpu_model": "A100",
+   "pricing": 1.0,
+   "core_hours_per_real_hour": 80.0,
+   "yuan_per_real_hour": 3.84,
+   "real_hours_left": 1567.4,
+   "days_left": 65.3
+  }
+ ],
+ "containers": [
+  {
+   "id": 42502,
+   "name": "22",
+   "gpu_model": "4090",
+   "pricing": 0.4375,
+   "weighted_card_hours": 156.56,
+   "real_hours": 357.86,
+   "core_hours": 12525.1,
+   "core_hours_per_real_hour": 35.0,
+   "yuan": 601.21,
+   "running": true,
+   "start": "2026-09-22T16:11:01+08:00",
+   "end": null
+  },
+  {
+   "id": 43039,
+   "name": "222",
+   "gpu_model": "4090",
+   "pricing": 0.4375,
+   "weighted_card_hours": 33.95,
+   "real_hours": 77.6,
+   "core_hours": 2715.9,
+   "core_hours_per_real_hour": 35.0,
+   "yuan": 130.36,
+   "running": false,
+   "start": "2026-10-04T15:54:18+08:00",
+   "end": "2026-10-07T21:30:09+08:00"
+  },
+  {
+   "id": 40771,
+   "name": "11",
+   "gpu_model": "4090",
+   "pricing": 0.4375,
+   "weighted_card_hours": 55.13,
+   "real_hours": 126.02,
+   "core_hours": 4410.7,
+   "core_hours_per_real_hour": 35.0,
+   "yuan": 211.71,
+   "running": false,
+   "start": "2026-08-27T11:58:54+08:00",
+   "end": "2026-09-01T18:00:07+08:00"
+  },
+  {
+   "id": 38574,
+   "name": "llm",
+   "gpu_model": "A100",
+   "pricing": 1.0,
+   "weighted_card_hours": 54.53,
+   "real_hours": 54.53,
+   "core_hours": 4362.3,
+   "core_hours_per_real_hour": 80.0,
+   "yuan": 209.39,
+   "running": false,
+   "start": "2026-07-23T17:01:20+08:00",
+   "end": "2026-07-25T23:33:07+08:00"
+  },
+  {
+   "id": 39258,
+   "name": "11",
+   "gpu_model": "A100",
+   "pricing": 1.0,
+   "weighted_card_hours": 7.94,
+   "real_hours": 7.94,
+   "core_hours": 635.1,
+   "core_hours_per_real_hour": 80.0,
+   "yuan": 30.48,
+   "running": false,
+   "start": "2026-08-02T23:42:47+08:00",
+   "end": "2026-08-03T07:39:11+08:00"
+  },
+  {
+   "id": 42955,
+   "name": "333",
+   "gpu_model": "4090",
+   "pricing": 0.4375,
+   "weighted_card_hours": 0.2,
+   "real_hours": 0.45,
+   "core_hours": 15.6,
+   "core_hours_per_real_hour": 35.0,
+   "yuan": 0.75,
+   "running": false,
+   "start": "2026-10-03T02:09:15+08:00",
+   "end": "2026-10-03T02:36:07+08:00"
+  }
+ ],
+ "note": "Card hours are a weighted quantity (real hours x pricing), not elapsed time; daily values are estimated by spreading each container cost over its lifetime because the platform provides no per-day breakdown."
+}
